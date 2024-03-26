@@ -1,1 +1,1 @@
-[Home](https://github.com/xhanulik/PATool/wiki/Test)
+[Home]
